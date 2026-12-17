@@ -268,7 +268,7 @@ export class AbstractMatrix {
     if (!this.isSymmetric()) return false;
 
     for (let i = 0; i < this.rows; i++) {
-      if (this.get(i, i) !== 0) return false;
+      if (Number(this.get(i, i)) !== 0) return false;
     }
 
     return true;
